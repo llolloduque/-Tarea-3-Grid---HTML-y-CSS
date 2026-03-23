@@ -1,0 +1,22 @@
+body {
+  font-family: Arial;
+  background: #f9e79f;
+  margin: 0;
+  padding: 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+.grid div {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+.grande {
+  grid-column: span 2;
+  grid-row: span 2;
+  background: #a0721c;
+}
